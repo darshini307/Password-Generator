@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+}
+body{
+    color: white;
+    background-image: url('pass.avif');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: fixed;
+    margin: auto;
+    max-height: 100vh;
+}
+header{
+    text-align: center;
+}
+.container{
+    flex-direction: column;
+    width: 300px;
+    margin: 50px auto;
+    display: flex;
+    gap: 20px;
+    color: white;
+   box-shadow: 0 0 5px 0;
+   background: inherit;
+   backdrop-filter: blur(50px);
+    border-radius: 12px;
+    justify-content: center;
+    text-align: center;
+    height: 50vh;
+    padding: 30px;
+}
+#generate-pass{
+    text-align: center;
+    justify-content: center;
+    background-color: red;
+    color:white;
+    border-color: rgb(237, 166, 166);
+    height: 40px;
+    border-radius: 12px;
+}
